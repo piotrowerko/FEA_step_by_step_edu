@@ -1,15 +1,16 @@
-# MES – przykład z trzema elementami (SageMath)
+# FEM – a three-element example (SageMath)
 
-Kod SageMath do przykładu metody elementów skończonych (MES) z filmu na kanale **Calmly Explained**:
+SageMath code for the finite element method (FEM) example from the video on the **Calmly Explained** channel:
 https://www.youtube.com/@CalmlyExplained
 
-Tarcza w płaskim stanie naprężenia podzielona na trzy elementy – prostokąt i dwa trójkąty: funkcje kształtu,
-macierze sztywności elementów, globalna macierz sztywności, obciążenie, rozwiązanie układu równań
-oraz odkształcenia i naprężenia w każdym elemencie.
+A plane-stress plate divided into three elements – a rectangle and two triangles: shape functions,
+element stiffness matrices, the global stiffness matrix, loads, solving the system of equations,
+and strains and stresses in each element.
 
-## Pliki
+## Files
 
-- `zad_3_ele_PiO_POPRAWNA_D_ALUM.sagews` – arkusz SageMath (CoCalc),
-- `zad_3_ele_PiO_POPRAWNA_D_ALUM.ipynb` – ten sam kod jako notatnik Jupyter (wymaga jądra SageMath).
+- `zad_3_ele_PiO_POPRAWNA_D_ALUM.sagews` – SageMath worksheet (CoCalc),
+- `zad_3_ele_PiO_POPRAWNA_D_ALUM.ipynb` – the same code as a Jupyter notebook (requires a SageMath kernel).
 
-Arkusz można otworzyć np. w [CoCalc](https://cocalc.com) albo w Jupyterze z zainstalowanym SageMath.
+The worksheet can be opened e.g. in [CoCalc](https://cocalc.com) or in Jupyter with SageMath installed.
+Comments and printed labels in the code are in Polish.
